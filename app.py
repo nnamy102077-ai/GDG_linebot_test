@@ -66,7 +66,7 @@ def handle_message(event: Event):
         response = model.generate_content(
             f"請一律使用台灣繁體中文回答。\n\n{user_message}"
         )
-        reply_text = response.text if response else "抱歉，我無法回答這個問題。“
+        reply_text = response.text if response else "抱歉，我無法回答這個問題。”
         
         line_bot_api.reply_message(
             event.reply_token,
